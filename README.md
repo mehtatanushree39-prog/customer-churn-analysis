@@ -2,7 +2,7 @@
 
 I used Excel, SQL and Power BI to find why customers leave.
 
-![Dashboard](churn-dashboard.png)
+![Dashboard](https://raw.githubusercontent.com/mehtatanushree39-prog/customer-churn-analysis/main/churn-dashboard.png)
 
 ## Files
 - Telco_cleaned.xlsx - Cleaned data with charts and pivots
